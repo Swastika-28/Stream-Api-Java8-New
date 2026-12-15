@@ -5,6 +5,8 @@ import java.util.stream.Collectors;
 
 
 //Print second and third-largest number as list
+//input:[1, 5, 4, 3, 6, 5, 6]
+//output:[3,4]
 
 public class Main {
     public static void main(String[] args) {

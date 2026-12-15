@@ -1,12 +1,15 @@
 package q2;
 
 
-//Square of odd numbers in a list
-
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.stream.Collectors;
+
+//Square of odd numbers in a list
+//input:[1,2,3,4,5]
+//output:[1, 9, 25]
+
 
 public class Main {
     public static void main(String[] args){
